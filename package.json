@@ -6,7 +6,7 @@
     "test": "node bot.js"
   },
   "author": "limonlupasta?!?",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "@discordjs/builders": "^1.3.0",
     "@discordjs/rest": "^1.5.0",
